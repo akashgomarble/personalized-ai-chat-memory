@@ -1,0 +1,281 @@
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "message": "I'm planning to switch jobs next year, and I prefer advice in Hindi."
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "response": "यह एक अच्छा समय है तैयारी शुरू करने का। क्योंकि आप अगले साल job switch plan कर रहे हैं, अभी से 3 चीज़ों पर ध्यान दें:  \n1) अपने resume/LinkedIn को अपडेट करें  \n2) जिस role में जाना है, उसकी skills gap पहचानें  \n3) 2–3 भरोसेमंद contacts से networking शुरू करें  \n\nअगर आप चाहें, तो मैं आपकी current role के हिसाब से एक practical switch roadmap भी बना सकता हूँ। Astrology के हिसाब से भी, सही timing समझने के लिए आपकी birth date, time, और place चाहिए होंगे।",
+  "context_used": [
+    "language_preference",
+    "career_goal"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "career_goal:planning_to_switch_jobs_next_year",
+      "label": "Career goal",
+      "value": "planning to switch jobs next year",
+      "category": "career"
+    }
+  ],
+  "memories_saved": [
+    {
+      "key": "career_goal:planning_to_switch_jobs_next_year",
+      "action": "created",
+      "value": "planning to switch jobs next year"
+    },
+    {
+      "key": "language_preference",
+      "action": "created",
+      "value": "Hindi"
+    }
+  ],
+  "history_messages_used": 0,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "message": "I also love playing cricket on weekends."
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "response": "बहुत बढ़िया—weekend cricket आपके लिए stress release और discipline दोनों का अच्छा mix हो सकता है। इससे consistency, teamwork, और quick decision-making जैसी qualities भी मजबूत होती हैं, जो job switch में काम आ सकती हैं।  \n\nआप चाहें तो मैं आपके लिए एक simple weekly plan बना सकता हूँ:  \n- weekdays: job prep  \n- weekend: cricket + recovery  \n- 1 slot: resume/networking  \n\nअगर astrology perspective चाहिए, तो आपकी birth date, time, और place के बिना मैं chart-based guidance नहीं दे सकता।",
+  "context_used": [
+    "language_preference",
+    "interest"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "interest:playing_cricket",
+      "label": "Interest",
+      "value": "playing cricket",
+      "category": "interest"
+    }
+  ],
+  "memories_saved": [
+    {
+      "key": "interest:playing_cricket",
+      "action": "created",
+      "value": "playing cricket"
+    }
+  ],
+  "history_messages_used": 2,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "message": "What should I focus on for my career?"
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "response": "चूँकि आप अगले साल job switch plan कर रहे हैं, अभी career में इन 4 चीज़ों पर focus करें:  \n1) **Core skill depth** — अपनी strongest skill को sharper बनाइए  \n2) **Switch-ready profile** — resume, LinkedIn, portfolio updated रखें  \n3) **Market awareness** — target roles और salary ranges समझें  \n4) **Networking** — recruiters, ex-colleagues, and peers से connection बनाइए  \n\nआपका weekend cricket discipline और teamwork को भी मजबूत करता है—इसे communication और leadership में translate करें।  \nअगर चाहें, मैं आपकी current role के हिसाब से exact career focus areas बता सकता हूँ।",
+  "context_used": [
+    "language_preference",
+    "career_goal"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "career_goal:planning_to_switch_jobs_next_year",
+      "label": "Career goal",
+      "value": "planning to switch jobs next year",
+      "category": "career"
+    }
+  ],
+  "memories_saved": [],
+  "history_messages_used": 4,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "message": "Why do you say that?"
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-1",
+  "response": "मैंने यह इसलिए कहा क्योंकि आपने बताया कि आप अगले साल job switch करना चाहते हैं। उस स्थिति में career focus का सबसे practical रास्ता होता है: skills को sharpen करना, profile तैयार रखना, और market/networking समझना।  \n\nCricket का mention मैंने इसलिए किया क्योंकि regular team sport से discipline, coordination, और quick thinking develop होते हैं—ये work life में useful होते हैं।  \n\nयह सामान्य guidance है, certainty नहीं। अगर आप चाहें, मैं इसे आपकी current job role के हिसाब से और specific बना सकता हूँ।",
+  "context_used": [
+    "language_preference",
+    "career_goal"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "career_goal:planning_to_switch_jobs_next_year",
+      "label": "Career goal",
+      "value": "planning to switch jobs next year",
+      "category": "career"
+    }
+  ],
+  "memories_saved": [],
+  "history_messages_used": 6,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "message": "What do you remember about my career plans?"
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "response": "मैं जानता हूँ कि आप **अगले साल नौकरी बदलने की योजना** बना रहे हैं।  \n\nअगर चाहें, तो मैं इसे ध्यान में रखकर आपको:\n- सही समय का अंदाज़ा,\n- बदलाव के लिए तैयारी,\n- और career transition के practical steps  \n\nबता सकता हूँ।",
+  "context_used": [
+    "language_preference",
+    "career_goal"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "career_goal:planning_to_switch_jobs_next_year",
+      "label": "Career goal",
+      "value": "planning to switch jobs next year",
+      "category": "career"
+    }
+  ],
+  "memories_saved": [],
+  "history_messages_used": 0,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "message": "Actually, I want to start my own business instead."
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "response": "समझ गया — अब मैं याद रखूँगा कि आपका career goal **अपना खुद का business शुरू करना** है।  \n\nअगर चाहें, मैं इसी goal के हिसाब से आपको:\n- business timing के लिए astrology perspective,\n- suitable fields,\n- और launch preparation  \n\nमें मदद कर सकता हूँ।",
+  "context_used": [
+    "language_preference",
+    "career_goal"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    },
+    {
+      "key": "career_goal:want_to_start_my_own_business",
+      "label": "Career goal",
+      "value": "want to start my own business",
+      "category": "career"
+    }
+  ],
+  "memories_saved": [
+    {
+      "key": "career_goal:want_to_start_my_own_business",
+      "action": "updated",
+      "value": "want to start my own business"
+    }
+  ],
+  "history_messages_used": 2,
+  "degraded": false
+}
+----------------------------------------------------------------------
+POST /chat
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "message": "Will I get married soon?"
+}
+->
+{
+  "user_id": "user-123",
+  "session_id": "session-2",
+  "response": "अगर आप ज्योतिषीय दृष्टि से “जल्द” शादी के बारे में जानना चाहते हैं, तो मुझे आपकी **जन्म तारीख, जन्म समय, और जन्म स्थान** चाहिए।  \n\nइनके बिना मैं भरोसेमंद reading नहीं दे सकता।  \nचाहें तो मैं बताऊँ कि किन संकेतों से marriage timing देखी जाती है।",
+  "context_used": [
+    "language_preference"
+  ],
+  "memories_used": [
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    }
+  ],
+  "memories_saved": [],
+  "history_messages_used": 4,
+  "degraded": false
+}
+----------------------------------------------------------------------
+GET /users/user-123/memories
+{
+  "user_id": "user-123",
+  "memories": [
+    {
+      "key": "career_goal:want_to_start_my_own_business",
+      "label": "Career goal",
+      "value": "want to start my own business",
+      "category": "career"
+    },
+    {
+      "key": "interest:playing_cricket",
+      "label": "Interest",
+      "value": "playing cricket",
+      "category": "interest"
+    },
+    {
+      "key": "language_preference",
+      "label": "Preferred language",
+      "value": "Hindi",
+      "category": "preference"
+    }
+  ]
+}
+----------------------------------------------------------------------
+LLM calls: 10, prompt tokens: 4688, completion tokens: 862
+embedding calls: 13, tokens: 121

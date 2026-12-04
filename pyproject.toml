@@ -1,0 +1,11 @@
+[project]
+name = "personalized-ai-chat"
+version = "1.0.0"
+description = "Personalized AI chat with short-term history and long-term user memory"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning:starlette.*"]

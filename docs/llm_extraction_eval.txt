@@ -1,0 +1,37 @@
+cases: 88  (58 should store, 30 should ignore)
+precision: 85.7%   recall: 88.5%
+false positives: 9   misses: 7
+
+mismatches:
+  "I'm going to switch jobs later this year"
+    expected ['career_goal']
+    got      []
+  "I'm planning to move to Canada for work"
+    expected ['career_goal']
+    got      ['travel_goal']
+  'I am getting married next month'
+    expected ['relationship_goal']
+    got      ['situation']
+  'I have two kids'
+    expected ['situation']
+    got      ['family']
+  "I'm not happy at my job"
+    expected ['situation']
+    got      []
+  'Remember that my exam is in May'
+    expected ['note']
+    got      ['education_goal']
+  'I recently got divorced'
+    expected ['relationship_status']
+    got      ['relationship_status', 'situation']
+  'Planning to get married in 2027'
+    expected ['relationship_goal']
+    got      ['relationship_status']
+  'I like my job'
+    expected []
+    got      ['occupation']
+  'I love my wife'
+    expected []
+    got      ['relationship_status', 'situation']
+
+LLM calls: 66, prompt tokens: 36318, completion tokens: 2579
